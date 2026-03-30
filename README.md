@@ -4,7 +4,7 @@
 docker-compose up -d
 
 ## Проверка
-http://yourdomain.com
+http://blackgreeeng0.com/
 
 ## SQL
 См. файл query.sql
